@@ -1,0 +1,61 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+
+# Large model files and external datasets
+tts_models/**/*.onnx
+tts_models/**/*.onnx.json
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Local audio material library
+sound_library/**/*.wav
+sound_library/**/*.mp3
+sound_library/**/*.flac
+sound_library/**/*.ogg
+sound_library/**/*.aiff
+sound_library/**/*.aif
+
+# Generated task artifacts
+tasks/*/available_assets.json
+tasks/*/missing_effects.json
+tasks/*/expand_raw.txt
+tasks/*/mix_manifest.json
+tasks/*/timeline.png
+tasks/*/result.wav
+tasks/*/jsons/
+tasks/*/sounds/
+tasks/*/narration/
+
+# Temporary exports
+exports/
+output/
+outputs/
+tmp/
+temp/
+*.log
